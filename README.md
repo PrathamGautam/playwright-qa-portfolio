@@ -9,7 +9,7 @@ Playwright + TypeScript end-to-end testing, a responsive demo shop, and CI-power
 [![Playwright QA](https://github.com/PrathamGautam/playwright-qa-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/PrathamGautam/playwright-qa-portfolio/actions/workflows/ci.yml)
 [![Deploy demo storefront](https://github.com/PrathamGautam/playwright-qa-portfolio/actions/workflows/pages.yml/badge.svg)](https://github.com/PrathamGautam/playwright-qa-portfolio/actions/workflows/pages.yml)
 
-**[Open the live demo](https://prathamgautam.github.io/playwright-qa-portfolio/) · [Explore the test suite](tests/storefront.spec.ts)**
+**[Run the storefront locally](#run-it-locally) · [Explore the test suite](tests/storefront.spec.ts)**
 
 </div>
 
@@ -59,7 +59,7 @@ npm run dev          # Run the storefront at http://127.0.0.1:5173
 
 - **Playwright QA** runs on pushes, pull requests, and manual dispatch. HTML reports are uploaded after every run; screenshots, traces, and videos are retained when a run fails.
 - **Deploy demo storefront** publishes the static app in `app/` to GitHub Pages whenever app files change.
-- To enable the live site for a fork, open **Settings → Pages**, set the source to **GitHub Actions**, and re-run the deployment workflow.
+- To publish the live demo, open this repository's **Settings → Pages**, set the source to **GitHub Actions**, then run **Deploy demo storefront** from the Actions tab. GitHub Pages must be enabled by a repository administrator once. The site will then be available at `https://prathamgautam.github.io/playwright-qa-portfolio/`.
 
 ## Project map
 
